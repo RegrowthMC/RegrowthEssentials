@@ -22,7 +22,7 @@ dependencies {
     compileOnly("io.papermc.paper:paper-api:26.2.build.+")
 
     // Libraries
-    implementation("io.github.revxrsal:lamp.common:4.0.1")
+    implementation("io.github.revxrsal:lamp.common:4.0.2")
     implementation("io.github.revxrsal:lamp.bukkit:4.0.1")
 }
 
